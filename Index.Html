@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYDIPHOTOVOLTAIQUE</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f6f5;color:#222}
+header{background:#075b38;color:white;padding:22px;text-align:center}
+header h1{font-size:25px}
+nav{background:#063d2a;padding:12px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none}
+.hero{background:#dcefe3;padding:35px 15px;text-align:center}
+.hero h2{color:#075b38}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;padding:15px}
+.product{background:white;padding:15px;border-radius:12px;text-align:center;box-shadow:0 2px 8px #ddd}
+.pic{font-size:55px}
+.price{color:#087a43;font-weight:bold}
+button{background:#078044;color:white;border:0;padding:11px;border-radius:7px;cursor:pointer}
+footer{background:#063d2a;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>☀️ AYDIPHOTOVOLTAIQUE</h1>
+<p>كل معدات الطاقة الشمسية في مكان واحد</p>
+</header>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#products">المنتجات</a>
+<a href="#contact">اتصل بنا</a>
+</nav>
+<section class="hero" id="home">
+<h2>استثمر في الطاقة، استثمر في المستقبل</h2>
+<p>ألواح شمسية، مضخات، بطاريات وVariateurs</p>
+</section>
+<h2 style="text-align:center" id="products">منتجاتنا ☀️</h2>
+<div class="products">
+<div class="product">
+<div class="pic">☀️</div>
+<h3>ألواح شمسية</h3>
+<p>Solar Panels</p>
+<p class="price">السعر حسب الطلب</p>
+<button onclick="order('ألواح شمسية')">اطلب الآن</button>
+</div>
+<div class="product">
+<div class="pic">🔋</div>
+<h3>بطاريات شمسية</h3>
+<p>Batteries</p>
+<p class="price">السعر حسب الطلب</p>
+<button onclick="order('بطاريات شمسية')">اطلب الآن</button>
+</div>
+<div class="product">
+<div class="pic">⚙️</div>
+<h3>Variateurs</h3>
+<p>INVT / Deye</p>
+<p class="price">السعر حسب الطلب</p>
+<button onclick="order('Variateur')">اطلب الآن</button>
+</div>
+<div class="product">
+<div class="pic">💧</div>
+<h3>مضخات مائية</h3>
+<p>Pompes solaires</p>
+<p class="price">السعر حسب الطلب</p>
+<button onclick="order('مضخة مائية')">اطلب الآن</button>
+</div>
+</div>
+<footer id="contact">
+<h3>AYDIPHOTOVOLTAIQUE</h3>
+<p>للطلب والاستفسار اتصل بنا</p>
+<p>44368076 - 44215747</p>
+<p>الدفع عند الاستلام متوفر حسب الاتفاق</p>
+</footer>
+<script>
+function order(product){
+let message="السلام عليكم، أريد طلب: "+product;
+window.open("https://wa.me/21644368076?text="+encodeURIComponent(message));
+}
+</script>
+</body>
+</html>
